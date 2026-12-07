@@ -16,7 +16,7 @@
       <a href="#call">Call for Papers</a>
       <a href="#dates">Important Dates</a>
       <a href="#submission">Submission</a>
-      <a href="#keynote">Keynote &amp; Panel</a>
+      <a href="#keynote">Keynote</a>
       <a href="#schedule">Schedule</a>
       <a href="#organizers">Organizers</a>
     </nav>
@@ -143,11 +143,52 @@
     </section>
 
     <section id="keynote">
-      <h2>Invited Keynote Speakers</h2>
+      <h2>Keynote Talk</h2>
+      <h3>Data-Efficient Approaches for Change Detection to Segmentation</h3>
+      <p><strong>Speaker:</strong> Dr. Ranga Raju Vatsavai</p>
+
+      <h4>Abstract</h4>
       <p>
-        As we did in previous years of this workshop, we plan to include a keynote and a panel in
-        the workshop program. Details of the plans will be finalized upon acceptance of the
-        workshop proposal.
+        The exponential growth of Earth-observation archives makes data-efficient training
+        essential. Yet standard data pruning methods were designed for balanced classification,
+        and they break down in the imbalanced, geographically structured settings that define
+        geospatial AI. This talk presents three advances that address this gap. First, we show that
+        existing dynamic pruning methods such as InfoBatch fail silently on imbalanced remote
+        sensing segmentation. Overall accuracy remains stable, but minority-class detection
+        collapses; for example, dead trees account for only 0.37% of pixels. We introduce
+        Class-Stratified InfoBatch (CS-IB), which restores minority-class F1 to above-baseline
+        levels at a 90% prune ratio while cutting training time by 38%. Second, we conduct the first
+        systematic study of data pruning for multi-temporal change detection. We find that no
+        existing criterion reliably outperforms random selection, because change detection
+        requires preserving change-distribution fidelity. That is, a coreset’s changed-pixel ratio
+        must match that of the full dataset, a property current methods lack. Our
+        Fidelity-Diversity-Consistency (FDC) framework operationalizes this insight and achieves
+        consistent gains, especially at extreme 1% retention budgets. Third, we demonstrate that
+        pool-wide selection distorts the geographic and foreground-prevalence structure of remote
+        sensing datasets under severe pruning. We propose STAC (STrAtified Coverage), which
+        allocates the selection budget across data-defined strata. Within each stratum, STAC
+        optimizes multi-view facility-location coverage by combining image appearance, annotation
+        morphology, and early model behavior. It achieves state-of-the-art mIoU at retention rates
+        of both 10% and 1% for forest segmentation. It also reveals that fine-tuning a pretrained
+        foundation model on just 1% of labeled data can match full-dataset performance.
+      </p>
+
+      <h4>Bio</h4>
+      <p>
+        Raju is a Chancellor’s Faculty Excellence Program Cluster Professor of Geospatial Analytics
+        in the Department of Computer Science at North Carolina State University (NCSU). His
+        research focuses on Geospatial AI, with applications in national security, geospatial
+        intelligence, natural resources, climate change impacts, and real-time actionable knowledge
+        extraction. Before joining NCSU in 2014, he was the first lead data scientist at Oak Ridge
+        National Laboratory, where he played a leadership role in establishing a data science
+        research thrust within the Computational Sciences and Engineering Division. He has
+        published more than 100 peer-reviewed articles in leading conferences (e.g., KDD, ICDM, SDM,
+        ECML/PKDD, ACM SIGSPATIAL GIS, NeurIPS) and journals (e.g., TPAMI), and has edited two books
+        on Knowledge Discovery from Sensor Data. He has served as an Area Chair and as a Senior
+        Program Committee (SPC) member and Program Committee (PC) member for major international
+        conferences (IJCNN, KDD, ICDM, WSDM, ECML/PKDD, PAKDD, CIKM, AAAI, IJCAI). He is a PC
+        Co-chair for IEEE Big Data 2026, General Co-chair for SSTD 2027, and PC Co-chair for BDA
+        2027. He holds an MS and a Ph.D. in computer science from the University of Minnesota.
       </p>
     </section>
 
@@ -163,7 +204,10 @@
 
         <div class="schedule-row">
           <div class="schedule-time">13:35–14:35</div>
-          <div><strong>Keynote Talk by Dr. Ranga Raju Vatsavai</strong></div>
+          <div>
+            <strong>Keynote Talk by Dr. Ranga Raju Vatsavai</strong><br>
+            Data-Efficient Approaches for Change Detection to Segmentation
+          </div>
         </div>
 
         <div class="schedule-row">
