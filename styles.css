@@ -91,6 +91,32 @@ header {
   margin-top: 20px;
 }
 
+.zoom-join {
+  margin-top: 24px;
+}
+
+.zoom-join a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 18px;
+  color: var(--black);
+  background: white;
+  border: 2px solid white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.zoom-join img {
+  width: 82px;
+  height: auto;
+}
+
+.zoom-join a:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
 main {
   max-width: 1100px;
   margin: 0 auto;
@@ -185,6 +211,10 @@ li {
 .schedule-note {
   font-weight: bold;
   font-style: italic;
+}
+
+.schedule-timezone {
+  margin-bottom: 8px;
 }
 
 .schedule {
